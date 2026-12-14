@@ -1,0 +1,31 @@
+/* DO NOT DELETE THE body DECLARATION BELOW, BUT YOU MAY EDIT IT */
+html {
+    margin: 0;
+    padding: 0;
+    background-color: skyblue;}
+
+body {background-color: skyblue;
+    padding-top: 56px;
+    font-family: "M PLUS Rounded 1c", sans-serif;}
+
+nav {font-family: Josefin Sans Medium;}
+
+a {font-family: "M PLUS Rounded 1c", sans-serif;}
+
+h1 {color: darkmagenta;
+    font-family: "M PLUS Rounded 1c", sans-serif; 
+    font-size: 40px;}
+
+h2 {color: ghostwhite;
+    font-family: "M PLUS Rounded 1c", sans-serif;}
+
+h3 {color: darkslategray;
+    font-family: "Josefin Sans Medium 500", sans-serif;}
+
+h4 {color: darkslategray;
+    font-family: "Josefin Sans Medium 500", sans-serif;}
+
+p {color: darkblue;
+    font-family: "M PLUS Rounded 1c", sans-serif}
+
+/* ADD YOUR CUSTOM CSS BELOW */
